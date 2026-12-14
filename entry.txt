@@ -1,0 +1,6 @@
+1 SHEET: front/¾/profile,6 expressions,4 poses. Pip,9: round face,amber eyes,left-cheek mole,copper bob+teal clip,mustard coat/red boots,#E8A33D/#0E7C7B,3.5-head body. Anchors verbatim always.
+2 SHOT:'[anchors]+[1 action/emotion]+[place/time]+[WS/MS/CU,lens,move]+soft key+flat 2D' NEG:'new face/hair/outfit,extra fingers,morph,text,blur'.
+3 LOCK: fixed seed/model; refs=sheet+last frame(ID.8/style.5); LoRA/adapter if supported. Same wardrobe/props/background; 3-5s shots,cut on action,match eyeline,end-frame=next start.
+4 SOUND: 1 voice ID,pitch/speed fixed; dialogue first,≤12 words/line,.3s pauses; lip-sync final audio,mouth in MS/CU. Voice-14LUFS,music-18dB,ambience-28dB,SFX on hits.
+5 QC: reject mole/clip/coat drift; denoise/deflicker→2×upscale→interpolate24fps if smooth; check hands/edges. Export1080×1920,H.264,24fps,16Mbps,AAC320k.
+6 FIX: drift→↑ref/LoRA,↓motion; swap→repeat anchors,simplify action; bad lips→shorter line,frontal MS; flicker→lock seed/light,still camera.
